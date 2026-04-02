@@ -1,0 +1,12 @@
+{
+  "name": "js-render",
+  "version": "1.0.0",
+  "description": "Basic 3D renderer in pure JS",
+  "main": "index.html",
+  "scripts": {
+    "serve": "live-server"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
